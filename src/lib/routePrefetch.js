@@ -6,7 +6,7 @@
 const ROUTE_IMPORTS = {
   "/algo": () => import("../pages/AlgoTrading"),
   "/courses": () => import("../pages/CoursesTelegram"),
-  "/influencer-management": () => import("../pages/InfluencerManagement"),
+  "/funded-account": () => import("../pages/FundedAccount"),
   "/pricing": () => import("../pages/PricingPage"),
   "/contact": () => import("../pages/ContactPage"),
 };

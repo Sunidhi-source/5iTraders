@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { ArrowRight, LineChart, Send, GraduationCap, Megaphone } from 'lucide-react'
+import { ArrowRight, LineChart, Send, GraduationCap, Trophy } from 'lucide-react'
 
 const SERVICES = [
   {
@@ -22,10 +22,10 @@ const SERVICES = [
     to: '/courses',
   },
   {
-    title: 'Influencer Management',
-    desc: 'Turnkey partnership infrastructure for brokers and prop firms.',
-    icon: Megaphone,
-    to: '/influencer-management',
+    title: 'Funded Account',
+    desc: 'Get your prop firm funded account passed within 1 week.',
+    icon: Trophy,
+    to: '/funded-account',
   },
 ]
 

@@ -350,10 +350,10 @@ export default function AdminDashboard() {
                       </div>
                     )}
 
-                    {/* Google Meet scheduling — only for Influencer Management leads
+                    {/* Google Meet scheduling — only for Funded Account leads (and legacy Influencer Management leads)
                         that asked for a meet. Admin pastes the link in manually
                         once it's scheduled on their own calendar. */}
-                    {lead.service_interest === 'Influencer Management' && lead.wants_google_meet && (
+                    {(lead.service_interest === 'Funded Account' || lead.service_interest === 'Influencer Management') && lead.wants_google_meet && (
                       <div className="mb-4 rounded-md border border-mist/10 bg-ink-800/60 p-3">
                         <div className="mb-2 flex items-center gap-1.5 font-mono text-[10px] uppercase text-mist/30">
                           <Video className="h-3 w-3" /> Google Meet

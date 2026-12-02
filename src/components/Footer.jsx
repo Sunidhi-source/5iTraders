@@ -5,7 +5,7 @@ import logo from "../assets/logo/logo.webp";
 const LINKS = [
   { label: "Algo Trading", to: "/algo" },
   { label: "Courses/Telegram", to: "/courses" },
-  { label: "Influencer Management", to: "/influencer-management" },
+  { label: "Funded Account", to: "/funded-account" },
   { label: "Pricing", to: "/pricing" },
   { label: "Contact Us", to: "/contact" },
 ];

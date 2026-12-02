@@ -12,7 +12,7 @@ const SERVICE_OPTIONS = [
   "Algo",
   "Telegram Premium",
   "Course",
-  "Influencer Management",
+  "Funded Account",
   "Others",
 ];
 
@@ -110,7 +110,7 @@ export default function LeadForm() {
     setStatus("submitting");
 
     const isCourse = values.service === "Course";
-    const isInfluencer = values.service === "Influencer Management";
+    const isFunded = values.service === "Funded Account";
 
     const submission = {
       name: values.name.trim(),
@@ -123,7 +123,7 @@ export default function LeadForm() {
       course_type: isCourse ? (selectedCourse?.name ?? null) : null,
       algo_addon: isCourse ? values.algoAddon : false,
       course_amount: isCourse ? courseAmount : null,
-      wants_google_meet: isInfluencer ? values.wantsGoogleMeet : false,
+      wants_google_meet: isFunded ? values.wantsGoogleMeet : false,
     };
 
     // Uses the submit_lead() RPC instead of a raw insert().select() —
@@ -357,8 +357,8 @@ export default function LeadForm() {
           </div>
         )}
 
-        {/* Influencer Management sub-section — only shown once selected above */}
-        {values.service === "Influencer Management" && (
+        {/* Funded Account sub-section — only shown once selected above */}
+        {values.service === "Funded Account" && (
           <div className="md:col-span-2 rounded-lg border border-mist/10 bg-ink-800/40 p-4">
             <label className="flex cursor-pointer items-start gap-2.5">
               <input
@@ -369,7 +369,7 @@ export default function LeadForm() {
               />
               <span className="flex items-start gap-2 text-xs text-mist/60">
                 <Video className="mt-0.5 h-3.5 w-3.5 shrink-0 text-signal" />
-                Schedule a Google Meet with our partnerships team — we&apos;ll
+                Schedule a Google Meet with our team — we&apos;ll
                 confirm a time and send the meeting link to your email.
               </span>
             </label>

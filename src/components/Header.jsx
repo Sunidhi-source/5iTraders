@@ -26,7 +26,7 @@ const NAV_LINKS = [
   { label: "Home", to: "/" },
   { label: "Algo Trading", to: "/algo" },
   { label: "Courses/Telegram", to: "/courses" },
-  { label: "Influencer Management", to: "/influencer-management" },
+  { label: "Funded Account", to: "/funded-account" },
 ];
 
 // Inline Telegram glyph — lucide has no brand icon for this.

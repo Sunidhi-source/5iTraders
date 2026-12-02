@@ -27,7 +27,7 @@ create index if not exists leads_created_at_idx on public.leads (created_at desc
 create index if not exists leads_status_idx on public.leads (status);
 
 -- ---------------------------------------------------------
--- leads: additional columns for Course + Influencer Management flows
+-- leads: additional columns for Course + Funded Account flows
 -- (safe to re-run — each statement is a no-op if the column already exists)
 -- ---------------------------------------------------------
 alter table public.leads add column if not exists course_type text;

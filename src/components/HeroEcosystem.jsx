@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { LineChart, Send, Megaphone, Handshake } from "lucide-react";
+import { LineChart, Send, Trophy, Handshake } from "lucide-react";
 
 // Four glass nodes that orbit AROUND the astronaut (HeroAstronaut) rather
 // than around a hub of their own — the astronaut is the center of the
@@ -28,9 +28,9 @@ const NODES = [
     floatDelay: "0.9s",
   },
   {
-    label: "Influencer Mgmt",
-    compactLabel: "Influencer",
-    icon: Megaphone,
+    label: "Funded Account",
+    compactLabel: "Funded",
+    icon: Trophy,
     left: "66.25%",
     top: "94.85%",
     floatDelay: "1.8s",

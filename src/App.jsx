@@ -1,5 +1,5 @@
 import { Suspense, lazy } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
@@ -22,7 +22,7 @@ import Home from './pages/Home'
 // engages.
 const AlgoTrading = lazy(() => import('./pages/AlgoTrading'))
 const CoursesTelegram = lazy(() => import('./pages/CoursesTelegram'))
-const InfluencerManagement = lazy(() => import('./pages/InfluencerManagement'))
+const FundedAccount = lazy(() => import('./pages/FundedAccount'))
 const PricingPage = lazy(() => import('./pages/PricingPage'))
 const ContactPage = lazy(() => import('./pages/ContactPage'))
 const AdminLogin = lazy(() => import('./pages/AdminLogin'))
@@ -66,9 +66,11 @@ export default function App() {
           <Route path="/algo" element={<SiteLayout><AlgoTrading /></SiteLayout>} />
           <Route path="/courses" element={<SiteLayout><CoursesTelegram /></SiteLayout>} />
           <Route
-            path="/influencer-management"
-            element={<SiteLayout><InfluencerManagement /></SiteLayout>}
+            path="/funded-account"
+            element={<SiteLayout><FundedAccount /></SiteLayout>}
           />
+          {/* Old URL — keep existing links/bookmarks working */}
+          <Route path="/influencer-management" element={<Navigate to="/funded-account" replace />} />
           <Route path="/pricing" element={<SiteLayout><PricingPage /></SiteLayout>} />
           <Route path="/contact" element={<SiteLayout><ContactPage /></SiteLayout>} />
           <Route path="/admin/login" element={<AdminLogin />} />
